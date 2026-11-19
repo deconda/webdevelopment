@@ -1,0 +1,178 @@
+body {
+    background-color: #D1FFBD;
+    width: 98%;
+    margin: auto;
+}
+
+header > h1 {
+    font-size: 300%;
+}
+
+footer > p {
+    font-size: 15px;
+}
+
+footer, header {
+    text-align: center;
+    background-color: gray;
+    color: white;
+    padding: 8px 0;
+    border-top: 8px solid white;
+    text-shadow: 5px 5px 5px black;
+    font-family: "Bauhaus 93", Geneva, Tahoma, serif;
+}
+
+
+
+footer p {
+    margin: 0;
+}
+
+header::first-letter{
+    font-size: 160%;
+
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+a {
+    color: #1b5e20;
+}
+
+
+main section {
+    background-color: #F0F0F0D9;
+    padding: 15px 20px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+main section h2 {
+    margin-top: 0;
+    padding-bottom: 4px;
+    color: #333;
+}
+
+main section figure {
+    float: right;
+    margin: 0 0 10px 20px;
+}
+
+main section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: left;
+    width: 100%;
+    font: normal 12px/150% Verdana, Arial, Helvetica, sans-serif;
+    background: #fff;
+    overflow: hidden;
+    border: 2px solid #36752D;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    border-radius: 6px;
+}
+
+table td,
+table th {
+    padding: 2px 3px;
+}
+
+table thead th {
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0.05, #36752D), color-stop(1, #85C785));
+    background: -moz-linear-gradient(center top, #36752D 5%, #85C785 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#36752D', endColorstr='#85C785');
+    background-color: #36752D;
+    color: #0F0F0F;
+    font-size: 14px;
+    font-weight: bold;
+    border-left: 3px solid #3E6E32;
+}
+
+table thead th:first-child {
+    border: none;
+}
+
+table tbody td {
+    color: #275420;
+    border-left: 3px solid #3E6E32;
+    font-size: 12px;
+    border-bottom: 1px solid #E1EEF4;
+    font-weight: bold;
+}
+
+table tbody .alt td {
+    background: #DFFFDE;
+    color: #275420;
+}
+
+table tbody td:first-child {
+    border-left: none;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table tfoot td div {
+    border-top: 1px solid #36752D;
+    background: #DFFFDE;
+}
+
+table tfoot td {
+    padding: 0;
+    font-size: 12px;
+}
+
+table tfoot td div {
+    padding: 2px;
+}
+
+table tfoot td ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: right;
+}
+
+table tfoot li {
+    display: inline;
+}
+
+table tfoot li a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 2px 8px;
+    margin: 1px;
+    color: #FFFFFF;
+    border: 1px solid #36752D;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    border-radius: 3px;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0.05, #36752D), color-stop(1, #85C785));
+    background: -moz-linear-gradient(center top, #36752D 5%, #85C785 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#36752D', endColorstr='#85C785');
+    background-color: #36752D;
+}
+
+table tfoot ul.active,
+table tfoot ul a:hover {
+    text-decoration: none;
+    border-color: #275420;
+    color: #FFFFFF;
+    background: none;
+    background-color: #36752D;
+}
+
+table tbody td.onbekend,
+table tbody .alt td.onbekend {
+    background-color: red;
+}
+
+
+
